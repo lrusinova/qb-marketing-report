@@ -1,8 +1,35 @@
 {
-  "generatedAt": "Nov 27, 2026",
-  "total": 18,
+  "generatedAt": "Nov 30, 2026",
+  "total": 11,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-12435",
+      "title": "[Core] Launch Program — Q3 2026",
+      "type": "Marketing Initiative",
+      "assignee": "Rusinova, Luiza",
+      "partialBU": "QB-Core",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-13663",
+      "title": "Onsite GSD Task List/Assignments - San Diego",
+      "type": "Task",
+      "assignee": "Hightower , Bridgette",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-13657",
+      "title": "Staffing List & Assignments for Location - San Diego",
+      "type": "Task",
+      "assignee": "Hightower , Bridgette",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-15438",
       "title": "review negative keywords",
@@ -72,96 +99,6 @@
       "type": "Task",
       "assignee": "Englert , Caroline",
       "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-13643",
-      "title": "Staffing List & Assignments for Location - Dallas",
-      "type": "Task",
-      "assignee": "Hightower , Bridgette",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15357",
-      "title": "Pave competitor pages - replace existing clear/white hero images with new ",
-      "type": "Task",
-      "assignee": "Robinson, Mia",
-      "partialBU": "Pave",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14812",
-      "title": "[Cross-BU] [Phase 1] Sponsorship Prospectus — Empower 27",
-      "type": "Task",
-      "assignee": "Speidel, Lindsey",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14950",
-      "title": "[Cross-BU] [Phase 1] Sponsorship Application Form — Empower 27",
-      "type": "Task",
-      "assignee": "Speidel, Lindsey",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14951",
-      "title": "[Cross-BU] [Phase 1] Sponsorship Payment Process Confirmed — Empower 27",
-      "type": "Task",
-      "assignee": "Speidel, Lindsey",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14803",
-      "title": "[Cross-BU] [Phase 1] Internal Project Kickoff — Empower 27",
-      "type": "Task",
-      "assignee": "Hightower , Bridgette",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14988",
-      "title": "Fastfield Website Hero Illustration",
-      "type": "Task",
-      "assignee": "Brady, Jessica",
-      "partialBU": "FastField",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-13385",
-      "title": "Storefront/swag launch coordination (with Lynn Tan, SRE)",
-      "type": "Task",
-      "assignee": "Rusinova, Luiza",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14253",
-      "title": "[Pave] Team Alignment — Scope Definition & Meeting Notes",
-      "type": "Task",
-      "assignee": "Rusinova, Luiza",
-      "partialBU": "Pave",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-13391",
-      "title": "Website priority-page delivery tracking (Partner across all 14 Highest-priority pages)",
-      "type": "Task",
-      "assignee": "Rusinova, Luiza",
-      "partialBU": "Pave",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
