@@ -1,8 +1,44 @@
 {
-  "generatedAt": "Dec 3, 2026",
-  "total": 7,
+  "generatedAt": "Dec 4, 2026",
+  "total": 11,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-15463",
+      "title": "Dec 7",
+      "type": "Sub-task",
+      "assignee": "LaVielle, Esther",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15464",
+      "title": "Dec 9",
+      "type": "Sub-task",
+      "assignee": "Peralta, Maria",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15462",
+      "title": "Dec 4",
+      "type": "Sub-task",
+      "assignee": "Peralta, Maria",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15461",
+      "title": "Dec 2",
+      "type": "Sub-task",
+      "assignee": "Peralta, Maria",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-13651",
       "title": "Speaker Tech Check Onsite - Dallas",
