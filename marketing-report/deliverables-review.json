@@ -1,8 +1,53 @@
 {
-  "generatedAt": "Dec 4, 2026",
-  "total": 11,
+  "generatedAt": "Dec 7, 2026",
+  "total": 13,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-14984",
+      "title": "[Cross-BU] Customer Awards: Early Planning and 2027 Program Structure",
+      "type": "Epic",
+      "assignee": "Englert , Caroline",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-14959",
+      "title": "[Cross-BU] [Phase 1] Letter AI - Empower 27 Page",
+      "type": "Task",
+      "assignee": "Speidel, Lindsey",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-14949",
+      "title": "[Cross-BU] [Phase 1] Internal Announcement — Early Bird Pricing Extended — Empower 27",
+      "type": "Task",
+      "assignee": "Hightower , Bridgette",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-14947",
+      "title": "[Cross-BU] [Phase 1] Internal Registration Announcement — Empower 27",
+      "type": "Task",
+      "assignee": "Hightower , Bridgette",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-14807",
+      "title": "[Cross-BU] [Phase 1] Swoogo Registration Confirmation — Empower 27",
+      "type": "Task",
+      "assignee": "Hightower , Bridgette",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-15463",
       "title": "Dec 7",
@@ -72,33 +117,6 @@
       "type": "Sub-task",
       "assignee": "(unassigned)",
       "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15493",
-      "title": "Postman Account",
-      "type": "Sub-task",
-      "assignee": "Peralta, Maria",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15476",
-      "title": "Outreach Sequence",
-      "type": "Task",
-      "assignee": "Scura, Coco-Marie",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-12435",
-      "title": "[Core] Launch Program — Q3 2026",
-      "type": "Marketing Initiative",
-      "assignee": "Rusinova, Luiza",
-      "partialBU": "QB-Core",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
