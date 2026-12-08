@@ -1,8 +1,17 @@
 {
-  "generatedAt": "Dec 7, 2026",
-  "total": 13,
+  "generatedAt": "Dec 8, 2026",
+  "total": 14,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-15352",
+      "title": "November MoM MBR ",
+      "type": "Community & Advocacy Request",
+      "assignee": "LaVielle, Esther",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-14984",
       "title": "[Cross-BU] Customer Awards: Early Planning and 2027 Program Structure",
