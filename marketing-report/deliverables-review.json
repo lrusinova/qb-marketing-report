@@ -1,8 +1,26 @@
 {
-  "generatedAt": "Dec 8, 2026",
-  "total": 14,
+  "generatedAt": "Dec 9, 2026",
+  "total": 12,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-13608",
+      "title": "General Session Rehearsals Onsite - Boston",
+      "type": "Task",
+      "assignee": "Speidel, Lindsey",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-13664",
+      "title": "General Session Rehearsals Onsite - San Diego",
+      "type": "Task",
+      "assignee": "Speidel, Lindsey",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-15352",
       "title": "November MoM MBR ",
@@ -89,42 +107,6 @@
       "title": "Dec 2",
       "type": "Sub-task",
       "assignee": "Peralta, Maria",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-13651",
-      "title": "Speaker Tech Check Onsite - Dallas",
-      "type": "Task",
-      "assignee": "Hightower , Bridgette",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-13650",
-      "title": "General Session Rehearsals Onsite - Dallas",
-      "type": "Task",
-      "assignee": "Speidel, Lindsey",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15449",
-      "title": "replicate all in microsoft ads",
-      "type": "Sub-task",
-      "assignee": "(unassigned)",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15251",
-      "title": "Lead attribution dashboard by source and medium (see MKT-14741)",
-      "type": "Sub-task",
-      "assignee": "(unassigned)",
       "partialBU": null,
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
