@@ -1,8 +1,35 @@
 {
-  "generatedAt": "Dec 9, 2026",
-  "total": 12,
+  "generatedAt": "Dec 10, 2026",
+  "total": 11,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-15608",
+      "title": "Review guest posts: 6 titles for Pave and FastField ",
+      "type": "Sub-task",
+      "assignee": "(unassigned)",
+      "partialBU": "Pave",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15607",
+      "title": "Review brand mentions: 5 FastField placements in mobile forms lists",
+      "type": "Sub-task",
+      "assignee": "(unassigned)",
+      "partialBU": "FastField",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15241",
+      "title": "G2 and Capterra listing fixes: implement recommended changes",
+      "type": "Sub-task",
+      "assignee": "(unassigned)",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-13608",
       "title": "General Session Rehearsals Onsite - Boston",
@@ -72,42 +99,6 @@
       "type": "Task",
       "assignee": "Hightower , Bridgette",
       "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15463",
-      "title": "Dec 7",
-      "type": "Sub-task",
-      "assignee": "LaVielle, Esther",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15464",
-      "title": "Dec 9",
-      "type": "Sub-task",
-      "assignee": "Peralta, Maria",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15462",
-      "title": "Dec 4",
-      "type": "Sub-task",
-      "assignee": "Peralta, Maria",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15461",
-      "title": "Dec 2",
-      "type": "Sub-task",
-      "assignee": "Peralta, Maria",
-      "partialBU": null,
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
