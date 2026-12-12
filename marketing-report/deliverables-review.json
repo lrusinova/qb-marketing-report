@@ -1,5 +1,5 @@
 {
-  "generatedAt": "Dec 10, 2026",
+  "generatedAt": "Dec 12, 2026",
   "total": 11,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
