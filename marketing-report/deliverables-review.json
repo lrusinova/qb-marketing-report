@@ -1,8 +1,26 @@
 {
-  "generatedAt": "Dec 12, 2026",
-  "total": 11,
+  "generatedAt": "Dec 15, 2026",
+  "total": 9,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-13665",
+      "title": "Speaker Tech Check Onsite - San Diego",
+      "type": "Task",
+      "assignee": "Hightower , Bridgette",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-13658",
+      "title": "On-site team onboarding call - San Diego",
+      "type": "Task",
+      "assignee": "Hightower , Bridgette",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-15608",
       "title": "Review guest posts: 6 titles for Pave and FastField ",
@@ -62,42 +80,6 @@
       "title": "[Cross-BU] Customer Awards: Early Planning and 2027 Program Structure",
       "type": "Epic",
       "assignee": "Englert , Caroline",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14959",
-      "title": "[Cross-BU] [Phase 1] Letter AI - Empower 27 Page",
-      "type": "Task",
-      "assignee": "Speidel, Lindsey",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14949",
-      "title": "[Cross-BU] [Phase 1] Internal Announcement — Early Bird Pricing Extended — Empower 27",
-      "type": "Task",
-      "assignee": "Hightower , Bridgette",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14947",
-      "title": "[Cross-BU] [Phase 1] Internal Registration Announcement — Empower 27",
-      "type": "Task",
-      "assignee": "Hightower , Bridgette",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14807",
-      "title": "[Cross-BU] [Phase 1] Swoogo Registration Confirmation — Empower 27",
-      "type": "Task",
-      "assignee": "Hightower , Bridgette",
       "partialBU": "Cross-BU",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
