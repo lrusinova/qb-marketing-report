@@ -1,8 +1,35 @@
 {
-  "generatedAt": "Dec 15, 2026",
-  "total": 9,
+  "generatedAt": "Dec 16, 2026",
+  "total": 11,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-15376",
+      "title": "CAB roadshow & buy-in from Stakeholders ",
+      "type": "Task",
+      "assignee": "Englert , Caroline",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "WE-1191",
+      "title": "Copy edits for Pave Construction + FSM LPs",
+      "type": "Sub-task",
+      "assignee": "McGuire, Andy",
+      "partialBU": "Pave",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-14984",
+      "title": "[Cross-BU] Customer Awards — Empower 27",
+      "type": "Epic",
+      "assignee": "Englert , Caroline",
+      "partialBU": "Cross-BU",
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-13665",
       "title": "Speaker Tech Check Onsite - San Diego",
@@ -72,15 +99,6 @@
       "type": "Community & Advocacy Request",
       "assignee": "LaVielle, Esther",
       "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14984",
-      "title": "[Cross-BU] Customer Awards: Early Planning and 2027 Program Structure",
-      "type": "Epic",
-      "assignee": "Englert , Caroline",
-      "partialBU": "Cross-BU",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
