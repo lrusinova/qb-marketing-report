@@ -1,6 +1,6 @@
 {
-  "generatedAt": "Dec 17, 2026",
-  "total": 13,
+  "generatedAt": "Dec 18, 2026",
+  "total": 12,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
     {
@@ -108,15 +108,6 @@
       "type": "Sub-task",
       "assignee": "(unassigned)",
       "partialBU": "FastField",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15241",
-      "title": "G2 and Capterra listing fixes: implement recommended changes",
-      "type": "Sub-task",
-      "assignee": "(unassigned)",
-      "partialBU": null,
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
