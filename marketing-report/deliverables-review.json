@@ -1,8 +1,107 @@
 {
-  "generatedAt": "Dec 18, 2026",
-  "total": 12,
+  "generatedAt": "Dec 21, 2026",
+  "total": 20,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-15572",
+      "title": "SKO Staff/Attendee Lanyard Designs",
+      "type": "Task",
+      "assignee": "Brady, Jessica",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15570",
+      "title": "SWAG - SKO Stickers",
+      "type": "Task",
+      "assignee": "Brady, Jessica",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "WE-480",
+      "title": "Storylane Implementation ",
+      "type": "Epic",
+      "assignee": "(unassigned)",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "WE-127",
+      "title": "Ad-hoc Web Requests ",
+      "type": "Epic",
+      "assignee": "(unassigned)",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "WE-25",
+      "title": "Goldcast",
+      "type": "Epic",
+      "assignee": "(unassigned)",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15470",
+      "title": "Dec 18",
+      "type": "Sub-task",
+      "assignee": "Peralta, Maria",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15463",
+      "title": "Dec 7",
+      "type": "Sub-task",
+      "assignee": "LaVielle, Esther",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15464",
+      "title": "Dec 9",
+      "type": "Sub-task",
+      "assignee": "Peralta, Maria",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15465",
+      "title": "Dec 11",
+      "type": "Sub-task",
+      "assignee": "Peralta, Maria",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15468",
+      "title": "Dec 14",
+      "type": "Sub-task",
+      "assignee": "LaVielle, Esther",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15469",
+      "title": "Dec 16",
+      "type": "Sub-task",
+      "assignee": "Peralta, Maria",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "WE-986",
       "title": "[Cross-BU] UX Page Mockups & Prototype — Quickbase Rebrand & Rollout — Q3 2026",
@@ -81,33 +180,6 @@
       "type": "Task",
       "assignee": "Hightower , Bridgette",
       "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-13658",
-      "title": "On-site team onboarding call - San Diego",
-      "type": "Task",
-      "assignee": "Hightower , Bridgette",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15608",
-      "title": "Review guest posts: 6 titles for Pave and FastField ",
-      "type": "Sub-task",
-      "assignee": "(unassigned)",
-      "partialBU": "Pave",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15607",
-      "title": "Review brand mentions: 5 FastField placements in mobile forms lists",
-      "type": "Sub-task",
-      "assignee": "(unassigned)",
-      "partialBU": "FastField",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
