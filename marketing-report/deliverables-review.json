@@ -1,6 +1,6 @@
 {
-  "generatedAt": "Dec 21, 2026",
-  "total": 20,
+  "generatedAt": "Dec 22, 2026",
+  "total": 19,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
     {
@@ -170,15 +170,6 @@
       "title": "[Cross-BU] Customer Awards — Empower 27",
       "type": "Epic",
       "assignee": "Englert , Caroline",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-13665",
-      "title": "Speaker Tech Check Onsite - San Diego",
-      "type": "Task",
-      "assignee": "Hightower , Bridgette",
       "partialBU": "Cross-BU",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
