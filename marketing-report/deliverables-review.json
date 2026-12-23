@@ -1,8 +1,17 @@
 {
-  "generatedAt": "Dec 22, 2026",
+  "generatedAt": "Dec 23, 2026",
   "total": 19,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-15554",
+      "title": "Post December release notes blog to dive a little deeper into what's new ",
+      "type": "Community & Advocacy Request",
+      "assignee": "Englert , Caroline",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-15572",
       "title": "SKO Staff/Attendee Lanyard Designs",
@@ -162,15 +171,6 @@
       "type": "Sub-task",
       "assignee": "McGuire, Andy",
       "partialBU": "Pave",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-14984",
-      "title": "[Cross-BU] Customer Awards — Empower 27",
-      "type": "Epic",
-      "assignee": "Englert , Caroline",
-      "partialBU": "Cross-BU",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
