@@ -1,6 +1,6 @@
 {
-  "generatedAt": "Dec 25, 2026",
-  "total": 19,
+  "generatedAt": "Dec 28, 2026",
+  "total": 17,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
     {
@@ -153,24 +153,6 @@
       "type": "Task",
       "assignee": "Englert , Caroline",
       "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15376",
-      "title": "CAB roadshow & buy-in from Stakeholders ",
-      "type": "Task",
-      "assignee": "Englert , Caroline",
-      "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "WE-1191",
-      "title": "Copy edits for Pave Construction + FSM LPs",
-      "type": "Sub-task",
-      "assignee": "McGuire, Andy",
-      "partialBU": "Pave",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
