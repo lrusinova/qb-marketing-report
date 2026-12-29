@@ -1,8 +1,26 @@
 {
-  "generatedAt": "Dec 28, 2026",
-  "total": 17,
+  "generatedAt": "Dec 29, 2026",
+  "total": 18,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-15353",
+      "title": "QBR and December MoM MBR report",
+      "type": "Community & Advocacy Request",
+      "assignee": "LaVielle, Esther",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
+    {
+      "key": "MKT-15471",
+      "title": "Dec 21",
+      "type": "Sub-task",
+      "assignee": "LaVielle, Esther",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-15554",
       "title": "Post December release notes blog to dive a little deeper into what's new ",
@@ -144,15 +162,6 @@
       "type": "Task",
       "assignee": "(unassigned)",
       "partialBU": "FastField",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "MKT-15377",
-      "title": "Customer Invite list deadline",
-      "type": "Task",
-      "assignee": "Englert , Caroline",
-      "partialBU": null,
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
