@@ -1,8 +1,17 @@
 {
-  "generatedAt": "Dec 29, 2026",
+  "generatedAt": "Dec 30, 2026",
   "total": 18,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
+    {
+      "key": "MKT-15571",
+      "title": "SWAG - SOLVE Stickers",
+      "type": "Task",
+      "assignee": "Brady, Jessica",
+      "partialBU": null,
+      "partialChannel": null,
+      "note": "Could not determine channel from labels, summary, description, or comments"
+    },
     {
       "key": "MKT-15353",
       "title": "QBR and December MoM MBR report",
@@ -153,15 +162,6 @@
       "type": "Task",
       "assignee": "(unassigned)",
       "partialBU": "QB-Core",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "WE-869",
-      "title": "[Mobile Forms] UX design — AI Form Converter feature page",
-      "type": "Task",
-      "assignee": "(unassigned)",
-      "partialBU": "FastField",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
