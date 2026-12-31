@@ -1,6 +1,6 @@
 {
-  "generatedAt": "Dec 30, 2026",
-  "total": 18,
+  "generatedAt": "Dec 31, 2026",
+  "total": 15,
   "note": "These items exhausted all categorization signals (labels, summary, description, comments, Claude). Please assign a BU label or channel in Jira.",
   "items": [
     {
@@ -135,33 +135,6 @@
       "type": "Sub-task",
       "assignee": "Peralta, Maria",
       "partialBU": null,
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "WE-986",
-      "title": "[Cross-BU] UX Page Mockups & Prototype — Quickbase Rebrand & Rollout — Q3 2026",
-      "type": "Epic",
-      "assignee": "de Agosto, Ericson",
-      "partialBU": "Cross-BU",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "WE-994",
-      "title": "[QB] Intelligence Pack — Figma rebrand mockup",
-      "type": "Task",
-      "assignee": "(unassigned)",
-      "partialBU": "QB-Core",
-      "partialChannel": null,
-      "note": "Could not determine channel from labels, summary, description, or comments"
-    },
-    {
-      "key": "WE-992",
-      "title": "[QB] Extensions — Figma rebrand mockup",
-      "type": "Task",
-      "assignee": "(unassigned)",
-      "partialBU": "QB-Core",
       "partialChannel": null,
       "note": "Could not determine channel from labels, summary, description, or comments"
     }
